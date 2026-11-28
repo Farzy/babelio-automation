@@ -7,6 +7,8 @@ on:
   schedule:
     # Weekly run to catch newly disclosed vulnerabilities in dependencies.
     - cron: "0 6 * * 1"
+  # Allow manual runs (e.g. to re-check the dependency audit on demand).
+  workflow_dispatch:
 
 # Cancel any still-running CI for the same PR / branch when a newer run starts.
 concurrency:
